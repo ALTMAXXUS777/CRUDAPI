@@ -204,4 +204,4 @@ fun AppNavigation(viewModel: EstudianteViewModel) {
     SnackbarHost(hostState = snackbarHostState)
 }
 
-//Hello
+//HolaMundoTiposDatos
